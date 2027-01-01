@@ -26,10 +26,6 @@ a:hover {
   color: var(--color-primary-hover);
 }
 
-.v-popover.open .trigger a {
-  color: var(--color-primary);
-}
-
 .main-navigation a {
   color: white;
 }
@@ -82,11 +78,6 @@ a:hover {
 
 .avatar-image .initials {
   color: var(--color-primary);
-}
-
-/* active tab border bottom color */
-div.tab-navigation li.Tabs__tab {
-  border-bottom-color: var(--color-primary);
 }
 
 /* color of active filter tags in post teaser */

@@ -30,6 +30,9 @@
   --color-primary-hover: rgb(0, 168, 181);
   --color-primary-active: rgb(255, 172, 23);
   --color-primary-contrast: rgb(255, 238, 212);
+  /* The highlight of the primary colour: an open menu's trigger, the header's active links. Unset,
+     it is Ocelot's green; the brand keeps it in its own primary colour. */
+  --color-primary-highlight: var(--color-primary);
   --color-secondary: rgb(56, 57, 55);
   --color-secondary-active: rgb(135, 135, 135);
   --color-secondary-contrast: rgb(226, 230, 218);
